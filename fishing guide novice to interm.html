@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angler Command: Field Guide</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent: #38bdf8;
+            --text: #f1f5f9;
+            --text-dim: #94a3b8;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--accent);
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+        }
+
+        h1 { font-size: 1.5rem; color: var(--accent); text-transform: uppercase; letter-spacing: 2px; }
+        h2 { font-size: 1.2rem; border-left: 4px solid var(--accent); padding-left: 10px; margin-top: 30px; }
+        
+        .card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .lure-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .tag {
+            background: var(--accent);
+            color: var(--bg-color);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        ul { padding-left: 20px; color: var(--text-dim); }
+        li { margin-bottom: 10px; }
+        strong { color: var(--text); }
+
+        footer {
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            margin-top: 40px;
+            border-top: 1px solid var(--card-bg);
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Angler Command</h1>
+        <p style="font-size: 0.9rem;">From Novice to Intermediate Field Manual</p>
+    </header>
+
+    <div class="card">
+        <h2>01. Master the Gear</h2>
+        <div class="lure-grid">
+            <div>
+                <span class="tag">Beginner</span>
+                <p><strong>Senko Worms</strong><br>Rigged Texas-style. Virtually snag-proof.</p>
+            </div>
+            <div>
+                <span class="tag">Advanced</span>
+                <p><strong>Topwater Poppers</strong><br>For explosive surface strikes at dawn.</p>
+            </div>
+        </div>
+        <p><strong>Casting Tip:</strong> Use the <em>Sidearm Cast</em> when fishing under low-hanging trees to avoid snagging branches.</p>
+    </div>
+
+    <div class="card">
+        <h2>02. Environmental Intelligence</h2>
+        <ul>
+            <li><strong>Low Light (Dawn/Dusk):</strong> Fish move to the shallows. Use fast-moving baits.</li>
+            <li><strong>High Sun:</strong> Target "Structure" (docks, logs, lily pads). Fish are hiding in the shade.</li>
+            <li><strong>Pre-Storm:</strong> Falling barometric pressure often triggers aggressive feeding.</li>
+        </ul>
+    </div>
+
+    <div class="card" style="border: 1px dashed var(--accent);">
+        <h2>03. Deployment Checklist</h2>
+        <input type="checkbox"> Check Line for Frays<br>
+        <input type="checkbox"> Test Knot Strength<br>
+        <input type="checkbox"> Observe Water Clarity<br>
+        <input type="checkbox"> Identify Wind Direction<br>
+    </div>
+
+    <div class="card">
+        <h2>04. Tactical Advice</h2>
+        <p><em>"Don't fish for the people on the bank; fish for the predators in the water."</em></p>
+        <p>If you don't get a hit in 20 minutes, <strong>relocate</strong>. Stealth is your best weapon—walk quietly along the bank to avoid spooking fish in shallow water.</p>
+    </div>
+
+    <footer>
+        <p>Generated for GitHub Deployment &copy; 2026</p>
+    </footer>
+</div>
+
+</body>
+</html>
